@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Helping Hands NGO | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+body{
+    background:#f5f6fa;
+    font-family: 'Segoe UI';
+}
+
+.navbar{
+    background:#0a3d62 !important;
+}
+
+/* HERO SLIDER */
+.carousel-item{
+    height:70vh;
+}
+.carousel-item img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.carousel-caption{
+    background:rgba(0,0,0,0.6);
+    border-radius:15px;
+    padding:20px;
+}
+
+/* CARDS */
+.section-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+.section-box:hover{
+    transform:translateY(-8px);
+}
+
+/* BLOGS */
+.blog-box{
+    background:white;
+    border-radius:15px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.12);
+}
+.blog-box img{
+    border-radius:15px 15px 0 0;
+}
+.blog-box:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+}
+
+/* QUOTES */
+.quote-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.12);
+}
+.quote-img{
+    width:100%;
+    border-radius:20px;
+}
+.quote-text{
+    font-size:20px;
+    font-weight:600;
+    color:#2d3436;
+}
+.leader-name{
+    font-size:18px;
+    font-weight:bold;
+    color:#0a3d62;
+}
+
+/* FOOTER */
+footer{
+    background:#0a3d62;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark px-4">
+  <img src="https://e7.pngegg.com/pngimages/496/545/png-clipart-logo-brand-helping-hands-logo-text-hand.png" height="5%" width="5%">  
+  <a class="navbar-brand fw-bold" href="#">HELPING HANDS NGO</a>
+
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="menu">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SLIDER -->
+<div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+ <div class="carousel-inner">
+
+  <div class="carousel-item active">
+    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c">
+    <div class="carousel-caption">
+      <h2>Together We Can Change Lives</h2>
+      <p>Helping poor children and needy families</p>
+    </div>
+  </div>
+
+  <div class="carousel-item">
+    <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d">
+    <div class="carousel-caption">
+      <h2>Be the Reason Someone Smiles Today</h2>
+      <p>Your small help makes a big difference</p>
+    </div>
+  </div>
+
+  <div class="carousel-item">
+    <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d">
+    <div class="carousel-caption">
+      <h2>Serve Humanity</h2>
+      <p>We work for education, food and care</p>
+    </div>
+  </div>
+
+ </div>
+
+ <button class="carousel-control-prev" data-bs-target="#heroSlider" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+ </button>
+
+ <button class="carousel-control-next" data-bs-target="#heroSlider" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+ </button>
+
+</div>
+
+<br>
+
+<div class="container">
+
+ <div class="alert alert-success text-center fw-bold">
+   Welcome to HELPING HANDS NGO – A small help can create a big difference!
+ </div>
+
+ <div class="row g-4">
+
+   <div class="col-md-4" data-aos="zoom-in">
+     <div class="section-box">
+       <h4>Our Mission</h4>
+       <p>We aim to ensure that every child receives education, food and better living conditions.</p>
+     </div>
+   </div>
+
+   <div class="col-md-4" data-aos="zoom-in">
+     <div class="section-box">
+       <h4>What We Do</h4>
+       <p>We organize charity events, free medical camps, awareness programs and social help projects.</p>
+     </div>
+   </div>
+
+   <div class="col-md-4" data-aos="zoom-in">
+     <div class="section-box">
+       <h4>Why Support Us?</h4>
+       <p>Your support changes lives and builds a better society.</p>
+     </div>
+   </div>
+
+ </div>
+</div>
+
+<br>
+
+<!-- BLOG SECTION -->
+<div class="container">
+ <h2 class="text-center fw-bold">Articles & Awareness Blogs</h2>
+ <p class="text-center text-muted">Read inspiring and helpful stories</p>
+
+ <div class="row g-4">
+
+   <div class="col-md-4" data-aos="fade-up">
+     <div class="blog-box">
+        <img src="https://helplocal.in/blog/wp-content/uploads/2021/05/poverty-1.jpg" width="100%">
+        <div class="p-3">
+          <h5>Helping Poor Children</h5>
+          <p>Millions of children still do not get food and education. We must help.</p>
+        </div>
+     </div>
+   </div>
+
+   <div class="col-md-4" data-aos="fade-up">
+     <div class="blog-box">
+        <img src="https://hope2020.uk/wp-content/uploads/2025/10/post-image-980x653.jpg" width="100%">
+        <div class="p-3">
+          <h5>Why Charity Matters</h5>
+          <p>Charity spreads hope, love and support.</p>
+        </div>
+     </div>
+   </div>
+
+   <div class="col-md-4" data-aos="fade-up">
+     <div class="blog-box">
+        <img src="https://media.istockphoto.com/id/1625310710/photo/happy-group-of-volunteer-people-stacking-hands-celebrating-together-outdoor-teamwork-and.jpg?s=612x612&w=0&k=20&c=KrkTdMYjObaAhhwzsTnHf8dIDpdmc5pvAujfCl6riXU=" width="100%">
+        <div class="p-3">
+          <h5>Be a Volunteer</h5>
+          <p>Volunteers are real life heroes.</p>
+        </div>
+     </div>
+   </div>
+
+ </div>
+</div>
+
+<br>
+
+<!-- QUOTE SECTION -->
+<div class="container">
+  <h2 class="text-center fw-bold mb-4">Inspirational Sayings by Great Leaders</h2>
+
+  <!-- Mahatma Gandhi -->
+  <div class="row align-items-center mb-4">
+    <div class="col-md-2 text-center">
+      <img class="quote-img" src="https://assets.isu.pub/document-structure/230411162638-723db49c54da09323a29306776071d9c/v1/2b65e8664fe3de210cc371c0d6371900.jpeg" alt="Mahatma Gandhi">
+    </div>
+    <div class="col-md-8">
+      <div class="quote-card">
+        <p class="quote-text">“The best way to find yourself is to lose yourself in the service of others.”</p>
+        <p class="leader-name">— Mahatma Gandhi</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- APJ Abdul Kalam -->
+  <div class="row align-items-center mb-4 flex-row-reverse">
+    <div class="col-md-2 text-center">
+      <img class="quote-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/A._P._J._Abdul_Kalam_in_2008.jpg/960px-A._P._J._Abdul_Kalam_in_2008.jpg" alt="Dr APJ Abdul Kalam">
+    </div>
+    <div class="col-md-8">
+      <div class="quote-card">
+        <p class="quote-text">“Let us sacrifice our today so that our children can have a better tomorrow.”</p>
+        <p class="leader-name">— Dr. A. P. J. Abdul Kalam</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mother Teresa -->
+  <div class="row align-items-center mb-4">
+    <div class="col-md-2 text-center">
+      <img class="quote-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/300px-Mother_Teresa_1.jpg" alt="Mother Teresa">
+    </div>
+    <div class="col-md-8">
+      <div class="quote-card">
+        <p class="quote-text">“It’s not how much we give but how much love we put into giving.”</p>
+        <p class="leader-name">— Mother Teresa</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer class="text-center">
+  <p>© 2025 HopeForAll NGO | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
